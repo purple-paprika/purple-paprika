@@ -1,15 +1,12 @@
 <div align="center">
-  <h1>Hi, I'm [Your Name]</h1>
+  <h1>Hi, I'm C Santana</h1>
   <h3>Data Analyst | Turning raw data into decisions that matter</h3>
 
   <p>
-    <a href="mailto:YourEmailHere">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-    <a href="YourLinkedInProfileHere">
+    <a href="https://www.linkedin.com/in/cirmasantana/">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
-    <a href="YourGitHubProfileHere">
+    <a href="https://github.com/purple-paprika">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"/>
     </a>
   </p>
@@ -38,7 +35,7 @@ Currently open to full-time Data Analyst roles.
 - Data Analyst
 - Business Intelligence Analyst
 - Junior to Mid-level positions
-- Remote or hybrid preferred
+- Hybrid preferred
 
 ### Tech Stack
 
