@@ -20,7 +20,7 @@
 
 ### About Me
 
-I am a Data Analyst with a BCS-accredited diploma, trained in the full data pipeline from raw extraction and cleaning through to statistical insight, machine learning, and stakeholder-ready visualisations.  
+I am a Data Analyst with a BCS-accredited diploma, trained in the full data pipeline from raw extraction and cleaning through to statistical insight, machine learning, and stakeholder-ready visualisations. With a diverse background in digital design and special education. Having a strong foundation in web development (HTML, CSS, WordPress) and data analysis tools (SQL, Python, PowerBI). Proven ability to transform complex information into seamless dashboards. Known for a collaborative mindset, blending design expertise with user-centered thinking.
 I care about doing analysis that is honest, reproducible, and actually useful.
 
 Currently open to full-time Data Analyst roles.
