@@ -123,4 +123,4 @@ Currently open to full-time Data Analyst roles.
 ### Contact
 
 I am actively looking for full-time Data Analyst opportunities.  
-Feel free to reach out via email or LinkedIn.
+Feel free to reach out via LinkedIn.
