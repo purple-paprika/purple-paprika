@@ -113,12 +113,6 @@ Currently open to full-time Data Analyst roles.
 - Building a stronger portfolio with real-world datasets
 - Improving storytelling and stakeholder communication
 
-### GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YourGitHubUsernameHere&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=YourGitHubUsernameHere&theme=github-dark&hide_border=true" alt="GitHub Streak"/>
-</div>
 
 ### Education & Certifications
 
