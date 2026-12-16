@@ -76,7 +76,7 @@ Currently open to full-time Data Analyst roles.
 
 | Project | Description | Links |
 |---------|-------------|-------|
-| [Environmental-Toxin-Analysis-In-River-Systems] | People who spend more time using AI tools and who feel AI replaces more of their own thinking tend to report higher AI dependency. | [[Repo](https://github.com/purple-paprika/AI-Usage-and-Mental-Health)](#1) · [Notebook](#) |
+| Environmental-Toxin-Analysis-In-River-Systems | Simulated EDA of a statistical structure about students and anxiety in the the AI era. People who spend more time using AI tools and who feel AI replaces more of their own thinking tend to report higher AI dependency. | [[Repo](https://github.com/purple-paprika/AI-Usage-and-Mental-Health)](#1) · [Notebook](#) |
 | [Project Title 2] | Brief description of what the analysis covers and the key insight found. | [Repo](#) · [Notebook](#) |
 | [Project Title 3] | Brief description of what the analysis covers and the key insight found. | [Repo](#) · [Notebook](#) |
 
